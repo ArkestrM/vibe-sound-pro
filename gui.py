@@ -1175,7 +1175,7 @@ class VibeSoundGUI:
         self.status_bar.config(text=f"❌ Ошибка: {error}")
     
     def save_current_preset(self):
-        """Сохраняет пресет: спрашивает имя, сохраняет в проект + в FL Studio"""
+        """Сохраняет пресет: спрашивает имя, сохраняет в проект + в FL Studio как .fst"""
         if not self.current_preset:
             messagebox.showwarning("Внимание", "Сначала создайте пресет")
             return
@@ -1183,34 +1183,54 @@ class VibeSoundGUI:
         # 1. Спрашиваем имя
         name = simpledialog.askstring(
             "Сохранение пресета",
-            "Введите имя пресета:",
+            "Введите имя пресета:\n(будет сохранено в формате .fst)",
             initialvalue=self.current_preset.name
         )
         if not name or not name.strip():
-            return  # Пользователь нажал Cancel или оставил пустым
+            return
         
         name = name.strip()
         
-        # 2. Сохраняем локально в проекте
+        # 2. Сохраняем локально в проекте (JSON)
         self.preset_builder.save_preset(name)
         
-        # 3. Сохраняем в папку FL Studio
+        # 3. Сохраняем в папку FL Studio как .fst
         fl_presets_dir = r"C:\Users\ARKESTR\Documents\Image-Line\FL Studio\Presets\Mixer presets\VibeSound"
+        fst_ok = False
+        json_ok = False
+        
         try:
             os.makedirs(fl_presets_dir, exist_ok=True)
-            fl_filepath = os.path.join(fl_presets_dir, f"{name}.json")
-            import json
-            with open(fl_filepath, 'w', encoding='utf-8') as f:
-                json.dump(self.current_preset.to_dict(), f, indent=2, ensure_ascii=False)
             
-            messagebox.showinfo("Успех", 
-                f"Пресет сохранен!\n\n"
-                f"Имя: {name}\n"
-                f"Проект: presets/{name}.json\n"
-                f"FL Studio: {fl_filepath}")
+            # Сохраняем .fst (экспериментально)
+            fst_path = os.path.join(fl_presets_dir, f"{name}.fst")
+            fst_ok = self.preset_builder.save_as_fst(name, fst_path)
+            
+            # Также сохраняем JSON для надежности
+            json_path = os.path.join(fl_presets_dir, f"{name}.json")
+            with open(json_path, 'w', encoding='utf-8') as f:
+                json.dump(self.current_preset.to_dict(), f, indent=2, ensure_ascii=False)
+            json_ok = True
+            
+            # Формируем сообщение
+            msg = f"Пресет сохранен!\n\nИмя: {name}\n\n"
+            msg += f"Проект: presets/{name}.json\n"
+            if fst_ok:
+                msg += f"FL Studio (.fst): {fst_path}\n"
+            if json_ok:
+                msg += f"FL Studio (.json backup): {json_path}\n"
+            
+            if fst_ok:
+                msg += "\n✅ .fst создан. Открой его в FL Studio через Browser → Presets."
+            else:
+                msg += "\n⚠️ .fst не создан (экспериментальный формат).\n"
+                msg += "Используй .json или сохраните вручную через меню плагина."
+            
+            messagebox.showinfo("Успех", msg)
+            
         except Exception as e:
             messagebox.showwarning("Частично", 
-                f"Сохранено в проекте, но не в FL Studio:\n{str(e)}")
+                f"Сохранено в проекте, но ошибка в FL Studio:\n{str(e)}")
         
         self.update_recent_presets()
     

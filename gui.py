@@ -786,7 +786,22 @@ class VibeSoundGUI:
         self.status_bar.pack(side=tk.BOTTOM, fill=tk.X)
     
     def setup_clipboard_bindings(self):
-        """Ctrl+C / Ctrl+V / Ctrl+A во ВСЕХ полях ввода, включая русскую раскладку"""
+        """Ctrl+C / Ctrl+V / Ctrl+A во ВСЕХ полях ввода, включая русскую раскладку (через keycode)"""
+        
+        def handle_key(event):
+            """Универсальный обработчик: определяет физическую клавишу по keycode"""
+            # keycodes на Windows: V=86, C=67, A=65 (физические клавиши, не зависят от раскладки)
+            if not (event.state & 0x4):  # Ctrl не нажат
+                return
+            
+            keycode = event.keycode
+            
+            if keycode in (86, 118):  # V / М (физическая клавиша)
+                return paste_text(event)
+            elif keycode in (67, 99):  # C / С (физическая клавиша)
+                return copy_text(event)
+            elif keycode in (65, 97):  # A / Ф (физическая клавиша)
+                return select_all(event)
         
         def copy_text(event):
             """Копирует выделенный текст в буфер"""
@@ -887,23 +902,12 @@ class VibeSoundGUI:
                            isinstance(child, (tk.Entry, tk.Text, tk.Spinbox)))
                 
                 if is_input:
-                    # Вставка: Ctrl+V (англ) и Ctrl+М (рус)
+                    # Используем keycode вместо символов — работает на любой раскладке
+                    child.bind('<Control-KeyPress>', handle_key)
+                    # Добавляем стандартные английские для совместимости
                     child.bind('<Control-v>', paste_text)
-                    child.bind('<Control-V>', paste_text)
-                    child.bind('<Control-м>', paste_text)  # русская раскладка
-                    child.bind('<Control-М>', paste_text)
-                    
-                    # Копирование: Ctrl+C (англ) и Ctrl+С (рус)
                     child.bind('<Control-c>', copy_text)
-                    child.bind('<Control-C>', copy_text)
-                    child.bind('<Control-с>', copy_text)  # русская раскладка
-                    child.bind('<Control-С>', copy_text)
-                    
-                    # Выделить всё: Ctrl+A (англ) и Ctrl+Ф (рус)
                     child.bind('<Control-a>', select_all)
-                    child.bind('<Control-A>', select_all)
-                    child.bind('<Control-ф>', select_all)  # русская раскладка
-                    child.bind('<Control-Ф>', select_all)
                 
                 # Рекурсивно для вложенных фреймов
                 if child.winfo_children():

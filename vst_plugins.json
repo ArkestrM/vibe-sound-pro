@@ -1,0 +1,4952 @@
+[
+  {
+    "name": "Auto-Key",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Antares\\Auto-Key.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Auto-Tune Pro",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Antares\\Auto-Tune Pro.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Acid V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Acid V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "ARP 2600 V3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\ARP 2600 V3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "B-3 V2",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\B-3 V2.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Buchla Easel V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Buchla Easel V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Bus EXCITER-104",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Bus EXCITER-104.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Bus FORCE",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Bus FORCE.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Bus PEAK",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Bus PEAK.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Chorus DIMENSION-D",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Chorus DIMENSION-D.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Chorus JUN-6",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Chorus JUN-6.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Clavinet V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Clavinet V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "CMI V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\CMI V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Comp DIODE-609",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Comp DIODE-609.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Comp FET-76",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Comp FET-76.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Comp TUBE-STA",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Comp TUBE-STA.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Comp VCA-65",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Comp VCA-65.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "CP-70 V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\CP-70 V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "CS-80 V4",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\CS-80 V4.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "CZ V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\CZ V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Delay BRIGADE",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Delay BRIGADE.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Delay ETERNITY",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Delay ETERNITY.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Delay TAPE-201",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Delay TAPE-201.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Dist COLDFIRE",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Dist COLDFIRE.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Dist OPAMP-21",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Dist OPAMP-21.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Dist TUBE-CULTURE",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Dist TUBE-CULTURE.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "DX7 V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\DX7 V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Efx FRAGMENTS",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Efx FRAGMENTS.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Efx MOTIONS",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Efx MOTIONS.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Efx REFRACT",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Efx REFRACT.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Emulator II V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Emulator II V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "EQ SITRAL-295",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\EQ SITRAL-295.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Farfisa V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Farfisa V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Filter M12",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Filter M12.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Filter MINI",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Filter MINI.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Filter MS-20",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Filter MS-20.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Filter SEM",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Filter SEM.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Flanger BL-20",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Flanger BL-20.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Jun-6 V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Jun-6 V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Jup-8 V4",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Jup-8 V4.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "KORG MS-20 V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\KORG MS-20 V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Matrix-12 V2",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Matrix-12 V2.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Mellotron V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Mellotron V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Memory V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Memory V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Mini V4",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Mini V4.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "MiniBrute V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\MiniBrute V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "MiniFreak V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\MiniFreak V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Modular V3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Modular V3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "OP-Xa V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\OP-Xa V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Phaser BI-TRON",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Phaser BI-TRON.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Piano V3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Piano V3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Pre 1973",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Pre 1973.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Pre TridA",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Pre TridA.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Pre V76",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Pre V76.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Prophet-5 V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Prophet-5 V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Prophet-VS V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Prophet-VS V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Rev INTENSITY",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Rev INTENSITY.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Rev LX-24",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Rev LX-24.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Rev PLATE-140",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Rev PLATE-140.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Rev SPRING-636",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Rev SPRING-636.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Rotary CLS-222",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Rotary CLS-222.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SEM V2",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\SEM V2.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Solina V2",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Solina V2.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SQ80 V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\SQ80 V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Stage-73 V2",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Stage-73 V2.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Synclavier V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Synclavier V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Synthi V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Synthi V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Synthx V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Synthx V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Tape MELLO-FI",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Tape MELLO-FI.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Vocoder V",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Vocoder V.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "VOX Continental V2",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\VOX Continental V2.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Wurli V3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Arturia\\Wurli V3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Alto Flute 3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Alto Flute 3.vst3\\Contents\\x86_64-win\\SWAM Alto Flute 3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Alto Sax 3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Alto Sax 3.vst3\\Contents\\x86_64-win\\SWAM Alto Sax 3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Alto Trombone",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Alto Trombone.vst3\\Contents\\x86_64-win\\SWAM Alto Trombone.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Baritone Sax 3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Baritone Sax 3.vst3\\Contents\\x86_64-win\\SWAM Baritone Sax 3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Bass Clarinet 3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Bass Clarinet 3.vst3\\Contents\\x86_64-win\\SWAM Bass Clarinet 3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Bass Flute 3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Bass Flute 3.vst3\\Contents\\x86_64-win\\SWAM Bass Flute 3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Bass Trombone",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Bass Trombone.vst3\\Contents\\x86_64-win\\SWAM Bass Trombone.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Bass Tuba",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Bass Tuba.vst3\\Contents\\x86_64-win\\SWAM Bass Tuba.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Cello 3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Cello 3.vst3\\Contents\\x86_64-win\\SWAM Cello 3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Clarinet 3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Clarinet 3.vst3\\Contents\\x86_64-win\\SWAM Clarinet 3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Double Bass 3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Double Bass 3.vst3\\Contents\\x86_64-win\\SWAM Double Bass 3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Double Bass Trombone",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Double Bass Trombone.vst3\\Contents\\x86_64-win\\SWAM Double Bass Trombone.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Euphonium",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Euphonium.vst3\\Contents\\x86_64-win\\SWAM Euphonium.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Flugelhorn Eb",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Flugelhorn Eb.vst3\\Contents\\x86_64-win\\SWAM Flugelhorn Eb.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Flugelhorn",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Flugelhorn.vst3\\Contents\\x86_64-win\\SWAM Flugelhorn.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Flute 3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Flute 3.vst3\\Contents\\x86_64-win\\SWAM Flute 3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM French Horn Bb",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM French Horn Bb.vst3\\Contents\\x86_64-win\\SWAM French Horn Bb.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM French Horn F",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM French Horn F.vst3\\Contents\\x86_64-win\\SWAM French Horn F.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Piccolo 3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Piccolo 3.vst3\\Contents\\x86_64-win\\SWAM Piccolo 3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Piccolo Trumpet",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Piccolo Trumpet.vst3\\Contents\\x86_64-win\\SWAM Piccolo Trumpet.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Soprano Sax 3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Soprano Sax 3.vst3\\Contents\\x86_64-win\\SWAM Soprano Sax 3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Tenor Bass Trombone",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Tenor Bass Trombone.vst3\\Contents\\x86_64-win\\SWAM Tenor Bass Trombone.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Tenor Sax 3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Tenor Sax 3.vst3\\Contents\\x86_64-win\\SWAM Tenor Sax 3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Tenor Trombone",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Tenor Trombone.vst3\\Contents\\x86_64-win\\SWAM Tenor Trombone.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Trumpet C",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Trumpet C.vst3\\Contents\\x86_64-win\\SWAM Trumpet C.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Trumpet",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Trumpet.vst3\\Contents\\x86_64-win\\SWAM Trumpet.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Tuba Eb",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Tuba Eb.vst3\\Contents\\x86_64-win\\SWAM Tuba Eb.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Viola 3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Viola 3.vst3\\Contents\\x86_64-win\\SWAM Viola 3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SWAM Violin 3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audio Modeling\\SWAM Violin 3.vst3\\Contents\\x86_64-win\\SWAM Violin 3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RaveGenerator3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audioblast\\RaveGenerator3.vst3\\Contents\\x86_64-win\\RaveGenerator3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Big Goat",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Big Goat.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Blue Face",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Blue Face.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Chief Chorus",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Chief Chorus.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Chorus Ensembler",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Chorus Ensembler.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Dark Memory",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Dark Memory.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Deleight",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Deleight.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Distortion 1 mkII",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Distortion 1 mkII.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Doomagorgon",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Doomagorgon.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Dr Drive",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Dr Drive.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Dr Phase",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Dr Phase.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Echoes T7E mkII",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Echoes T7E mkII.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Electric Matter",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Electric Matter.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Flanger 117",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Flanger 117.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "GrainSpace",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\GrainSpace.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Green Reaper",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Green Reaper.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Harmonic Maximizer",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Harmonic Maximizer.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Heavy Pedal mkII",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Heavy Pedal mkII.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Klirrton Grindstein",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Klirrton Grindstein.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "L12X Solid State Amplifier",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\L12X Solid State Amplifier.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "LDC2-Compander",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\LDC2-Compander.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Low Filter",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Low Filter.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Octaver 82",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Octaver 82.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "PlexiTape",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\PlexiTape.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Polaris",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Polaris.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "PolyComp",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\PolyComp.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Pre-X7",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Pre-X7.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Pyros",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Pyros.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Side Filter",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Side Filter.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Solidus Randy 250",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Solidus Randy 250.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Solidus VS8100",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Solidus VS8100.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Space Age 555",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Space Age 555.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Space Station UM282",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Space Station UM282.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "The Bluesman",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\The Bluesman.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "The Driver",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\The Driver.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "The Overseer",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\The Overseer.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "The Shredder",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\The Shredder.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "The Sword",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\The Sword.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "TS1-TransientShaper",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\TS1-TransientShaper.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Tube Modulator",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\Tube Modulator.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "VertiVerb VRS23",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\VertiVerb VRS23.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "XenoVerb",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Audiority\\XenoVerb.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "AlborosieDubStation",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\AlborosieDubStation.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Dials",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\Dials.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "FogConvolver2",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\FogConvolver2.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Frostbite2",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\Frostbite2.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "GongAmp",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\GongAmp.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Mantis",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\Mantis.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "miniVerb",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\miniVerb.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Reels",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\Reels.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SpaceStrip",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\SpaceStrip.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Speakers",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\Speakers.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Springs",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\Springs.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "ThingsBubbles",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\ThingsBubbles.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "ThingsCrusher",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\ThingsCrusher.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "ThingsFlipEQ",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\ThingsFlipEQ.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "ThingsMotor",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\ThingsMotor.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "ThingsTexture",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\ThingsTexture.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "TypeA",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\TypeA.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "TypeB",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\TypeB.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Valves",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\Valves.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "VinylStrip",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\VinylStrip.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Wires",
+    "path": "C:\\Program Files\\Common Files\\VST3\\AudioThing\\Wires.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Low Control",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Black Salt Audio\\Low Control.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "BC Destructor VST3(Mono)",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Blue Cat Audio\\BC Destructor VST3(Mono).vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "BC Destructor VST3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Blue Cat Audio\\BC Destructor VST3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Melodyne",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Celemony\\Melodyne\\Melodyne.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Blackhole",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\Blackhole.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "CrushStation",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\CrushStation.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Crystals",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\Crystals.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "EChannel",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\EChannel.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "EQ45",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\EQ45.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "EQ65",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\EQ65.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "H3000 Band Delays",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\H3000 Band Delays.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "H3000 Factory",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\H3000 Factory.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "H910 Dual Harmonizer",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\H910 Dual Harmonizer.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "H910 Harmonizer",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\H910 Harmonizer.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "H949 Dual Harmonizer",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\H949 Dual Harmonizer.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "H949 Harmonizer",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\H949 Harmonizer.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Instant Flanger Mk II",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\Instant Flanger Mk II.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Instant Phaser Mk II",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\Instant Phaser Mk II.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "MangledVerb",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\MangledVerb.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "MicroPitch",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\MicroPitch.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Octavox",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\Octavox.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Omnipressor",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\Omnipressor.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Physion Mk II",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\Physion Mk II.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Precision Time Align",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\Precision Time Align.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Quadravox",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\Quadravox.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Rotary Mod",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\Rotary Mod.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "ShimmerVerb",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\ShimmerVerb.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SP2016 Reverb",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\SP2016 Reverb.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SplitEQ",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\SplitEQ.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Spring",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\Spring.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "TriceraChorus",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\TriceraChorus.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Tverb",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\Tverb.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "UltraChannel",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\UltraChannel.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "UltraReverb",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\UltraReverb.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "UltraTap",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\UltraTap.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Undulator",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Eventide\\Undulator.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "EZdrummer 3",
+    "path": "C:\\Program Files\\Common Files\\VST3\\EZdrummer 3.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "FabFilter Pro-Q 4",
+    "path": "C:\\Program Files\\Common Files\\VST3\\FabFilter\\FabFilter Pro-Q 4.vst3",
+    "format": "vst3",
+    "manufacturer": "FabFilter",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Minimonsta2",
+    "path": "C:\\Program Files\\Common Files\\VST3\\GForce\\Minimonsta2.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "OB-X",
+    "path": "C:\\Program Files\\Common Files\\VST3\\GForce\\OB-X.vst3\\Contents\\x86_64-win\\OB-X.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SEM",
+    "path": "C:\\Program Files\\Common Files\\VST3\\GForce\\SEM.vst3\\Contents\\x86_64-win\\SEM.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "AmpliTube 5",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\AmpliTube 5.vst3\\Contents\\x86_64-win\\AmpliTube 5.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Bass One",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Bass One.vst3\\Contents\\x86_64-win\\Bass One.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Black 76",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Black 76.vst3\\Contents\\x86_64-win\\Black 76.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Brickwall Limiter",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Brickwall Limiter.vst3\\Contents\\x86_64-win\\Brickwall Limiter.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "British Channel",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\British Channel.vst3\\Contents\\x86_64-win\\British Channel.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Bus Compressor",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Bus Compressor.vst3\\Contents\\x86_64-win\\Bus Compressor.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Channel Strip X",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Channel Strip X.vst3\\Contents\\x86_64-win\\Channel Strip X.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Classic Clipper",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Classic Clipper.vst3\\Contents\\x86_64-win\\Classic Clipper.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Classic Comp",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Classic Comp.vst3\\Contents\\x86_64-win\\Classic Comp.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Classic EQ",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Classic EQ.vst3\\Contents\\x86_64-win\\Classic EQ.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Classic Multi Band Limiter",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Classic Multi Band Limiter.vst3\\Contents\\x86_64-win\\Classic Multi Band Limiter.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Comprexxor",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Comprexxor.vst3\\Contents\\x86_64-win\\Comprexxor.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "CSR Hall",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\CSR Hall.vst3\\Contents\\x86_64-win\\CSR Hall.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "CSR Inverse",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\CSR Inverse.vst3\\Contents\\x86_64-win\\CSR Inverse.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "CSR Plate",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\CSR Plate.vst3\\Contents\\x86_64-win\\CSR Plate.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "CSR Room",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\CSR Room.vst3\\Contents\\x86_64-win\\CSR Room.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "De Esser",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\De Esser.vst3\\Contents\\x86_64-win\\De Esser.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Delay Lab",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Delay Lab.vst3\\Contents\\x86_64-win\\Delay Lab.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Dual Spring",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Dual Spring.vst3\\Contents\\x86_64-win\\Dual Spring.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Dyna-Mu",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Dyna-Mu.vst3\\Contents\\x86_64-win\\Dyna-Mu.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "EQ-73",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\EQ-73.vst3\\Contents\\x86_64-win\\EQ-73.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "EQ-81",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\EQ-81.vst3\\Contents\\x86_64-win\\EQ-81.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "EQ-PA",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\EQ-PA.vst3\\Contents\\x86_64-win\\EQ-PA.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "EQ-PB",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\EQ-PB.vst3\\Contents\\x86_64-win\\EQ-PB.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "EQ-PG",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\EQ-PG.vst3\\Contents\\x86_64-win\\EQ-PG.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "EQP-1A",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\EQP-1A.vst3\\Contents\\x86_64-win\\EQP-1A.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "EQual",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\EQual.vst3\\Contents\\x86_64-win\\EQual.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Fame Studio Reverb",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Fame Studio Reverb.vst3\\Contents\\x86_64-win\\Fame Studio Reverb.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Filter Fusion",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Filter Fusion.vst3\\Contents\\x86_64-win\\Filter Fusion.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Joe Chiccarelli Vocal Strip",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Joe Chiccarelli Vocal Strip.vst3\\Contents\\x86_64-win\\Joe Chiccarelli Vocal Strip.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Leslie",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Leslie.vst3\\Contents\\x86_64-win\\Leslie.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Linear Phase EQ",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Linear Phase EQ.vst3\\Contents\\x86_64-win\\Linear Phase EQ.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Lo-Fi Punch",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Lo-Fi Punch.vst3\\Contents\\x86_64-win\\Lo-Fi Punch.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Master EQ-432",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Master EQ-432.vst3\\Contents\\x86_64-win\\Master EQ-432.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Master Match X",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Master Match X.vst3\\Contents\\x86_64-win\\Master Match X.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Metering",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Metering.vst3\\Contents\\x86_64-win\\Metering.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Mic Room",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Mic Room.vst3\\Contents\\x86_64-win\\Mic Room.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "One",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\One.vst3\\Contents\\x86_64-win\\One.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Opto Comp",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Opto Comp.vst3\\Contents\\x86_64-win\\Opto Comp.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Precision Comp-Limiter",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Precision Comp-Limiter.vst3\\Contents\\x86_64-win\\Precision Comp-Limiter.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Pusher",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Pusher.vst3\\Contents\\x86_64-win\\Pusher.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Quad Compressor",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Quad Compressor.vst3\\Contents\\x86_64-win\\Quad Compressor.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Quad Image",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Quad Image.vst3\\Contents\\x86_64-win\\Quad Image.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Quad Limiter",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Quad Limiter.vst3\\Contents\\x86_64-win\\Quad Limiter.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Saturator X",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Saturator X.vst3\\Contents\\x86_64-win\\Saturator X.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Space Delay",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Space Delay.vst3\\Contents\\x86_64-win\\Space Delay.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Stealth Limiter",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Stealth Limiter.vst3\\Contents\\x86_64-win\\Stealth Limiter.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Sunset Sound Studio Reverb",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Sunset Sound Studio Reverb.vst3\\Contents\\x86_64-win\\Sunset Sound Studio Reverb.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "T-RackS 6",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\T-RackS 6.vst3\\Contents\\x86_64-win\\T-RackS 6.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Tape Echo",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Tape Echo.vst3\\Contents\\x86_64-win\\Tape Echo.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Tape Machine 24",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Tape Machine 24.vst3\\Contents\\x86_64-win\\Tape Machine 24.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Tape Machine 440",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Tape Machine 440.vst3\\Contents\\x86_64-win\\Tape Machine 440.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Tape Machine 80",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Tape Machine 80.vst3\\Contents\\x86_64-win\\Tape Machine 80.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Tape Machine 99",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\Tape Machine 99.vst3\\Contents\\x86_64-win\\Tape Machine 99.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "TASCAM 388",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\TASCAM 388.vst3\\Contents\\x86_64-win\\TASCAM 388.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "TASCAM PORTA ONE",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\TASCAM PORTA ONE.vst3\\Contents\\x86_64-win\\TASCAM PORTA ONE.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "TEAC A-3340S",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\TEAC A-3340S.vst3\\Contents\\x86_64-win\\TEAC A-3340S.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "TEAC A-6100 MKII",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\TEAC A-6100 MKII.vst3\\Contents\\x86_64-win\\TEAC A-6100 MKII.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "The Farm Stone Room",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\The Farm Stone Room.vst3\\Contents\\x86_64-win\\The Farm Stone Room.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "VC-670",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\VC-670.vst3\\Contents\\x86_64-win\\VC-670.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "White 2A",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\White 2A.vst3\\Contents\\x86_64-win\\White 2A.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "White Channel",
+    "path": "C:\\Program Files\\Common Files\\VST3\\IK Multimedia\\White Channel.vst3\\Contents\\x86_64-win\\White Channel.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Ozone 11 Clarity",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\Ozone 11 Clarity.vst3",
+    "format": "vst3",
+    "manufacturer": "iZotope",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Ozone 11 Dynamic EQ",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\Ozone 11 Dynamic EQ.vst3",
+    "format": "vst3",
+    "manufacturer": "iZotope",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Ozone 11 Dynamics",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\Ozone 11 Dynamics.vst3",
+    "format": "vst3",
+    "manufacturer": "iZotope",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Ozone 11 Equalizer",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\Ozone 11 Equalizer.vst3",
+    "format": "vst3",
+    "manufacturer": "iZotope",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Ozone 11 Exciter",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\Ozone 11 Exciter.vst3",
+    "format": "vst3",
+    "manufacturer": "iZotope",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Ozone 11 Imager",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\Ozone 11 Imager.vst3",
+    "format": "vst3",
+    "manufacturer": "iZotope",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Ozone 11 Impact",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\Ozone 11 Impact.vst3",
+    "format": "vst3",
+    "manufacturer": "iZotope",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Ozone 11 Low End Focus",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\Ozone 11 Low End Focus.vst3",
+    "format": "vst3",
+    "manufacturer": "iZotope",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Ozone 11 Master Rebalance",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\Ozone 11 Master Rebalance.vst3",
+    "format": "vst3",
+    "manufacturer": "iZotope",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Ozone 11 Match EQ",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\Ozone 11 Match EQ.vst3",
+    "format": "vst3",
+    "manufacturer": "iZotope",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Ozone 11 Maximizer",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\Ozone 11 Maximizer.vst3",
+    "format": "vst3",
+    "manufacturer": "iZotope",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Ozone 11 Spectral Shaper",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\Ozone 11 Spectral Shaper.vst3",
+    "format": "vst3",
+    "manufacturer": "iZotope",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Ozone 11 Stabilizer",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\Ozone 11 Stabilizer.vst3",
+    "format": "vst3",
+    "manufacturer": "iZotope",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Ozone 11 Vintage Compressor",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\Ozone 11 Vintage Compressor.vst3",
+    "format": "vst3",
+    "manufacturer": "iZotope",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Ozone 11 Vintage EQ",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\Ozone 11 Vintage EQ.vst3",
+    "format": "vst3",
+    "manufacturer": "iZotope",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Ozone 11 Vintage Limiter",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\Ozone 11 Vintage Limiter.vst3",
+    "format": "vst3",
+    "manufacturer": "iZotope",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Ozone 11 Vintage Tape",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\Ozone 11 Vintage Tape.vst3",
+    "format": "vst3",
+    "manufacturer": "iZotope",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Ozone 11",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\Ozone 11.vst3",
+    "format": "vst3",
+    "manufacturer": "iZotope",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RX 11 Breath Control",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\RX 11 Breath Control.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RX 11 Connect",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\RX 11 Connect.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RX 11 De-click",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\RX 11 De-click.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RX 11 De-clip",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\RX 11 De-clip.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RX 11 De-crackle",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\RX 11 De-crackle.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RX 11 De-ess",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\RX 11 De-ess.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RX 11 De-hum",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\RX 11 De-hum.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RX 11 De-plosive",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\RX 11 De-plosive.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RX 11 De-reverb",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\RX 11 De-reverb.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RX 11 Dialogue Isolate",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\RX 11 Dialogue Isolate.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RX 11 Guitar De-noise",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\RX 11 Guitar De-noise.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RX 11 Monitor",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\RX 11 Monitor.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RX 11 Mouth De-click",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\RX 11 Mouth De-click.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RX 11 Repair Assistant",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\RX 11 Repair Assistant.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RX 11 Spectral De-noise",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\RX 11 Spectral De-noise.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RX 11 Voice De-noise",
+    "path": "C:\\Program Files\\Common Files\\VST3\\iZotope\\RX 11 Voice De-noise.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Amplifikation360",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Kuassa\\Amplifikation360.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "AmplifikationCaliburn",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Kuassa\\AmplifikationCaliburn.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "AmplifikationClarent",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Kuassa\\AmplifikationClarent.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "AmplifikationCreme",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Kuassa\\AmplifikationCreme.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "AmplifikationLancaster",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Kuassa\\AmplifikationLancaster.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "AmplifikationMatchlock",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Kuassa\\AmplifikationMatchlock.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "AmplifikationRectifor",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Kuassa\\AmplifikationRectifor.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "AmplifikationVermilion",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Kuassa\\AmplifikationVermilion.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "AmplifikationVVV",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Kuassa\\AmplifikationVVV.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "CerberusBassAmp",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Kuassa\\CerberusBassAmp.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "EfektorMoonMuffin",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Kuassa\\EfektorMoonMuffin.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "StageOne",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Leapwing Audio\\StageOne.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Rift",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Minimal Audio\\Rift.vst3\\Contents\\x86_64-win\\Rift.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Mariana",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Moog Music\\Mariana.vst3\\Contents\\x86_64-win\\Mariana.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "MF-101S",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Moog Music\\MF-101S.vst3\\Contents\\x86_64-win\\MF-101S.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "MF-102S",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Moog Music\\MF-102S.vst3\\Contents\\x86_64-win\\MF-102S.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "MF-103S",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Moog Music\\MF-103S.vst3\\Contents\\x86_64-win\\MF-103S.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "MF-104S",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Moog Music\\MF-104S.vst3\\Contents\\x86_64-win\\MF-104S.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "MF-105S",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Moog Music\\MF-105S.vst3\\Contents\\x86_64-win\\MF-105S.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "MF-107S",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Moog Music\\MF-107S.vst3\\Contents\\x86_64-win\\MF-107S.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "MF-108S",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Moog Music\\MF-108S.vst3\\Contents\\x86_64-win\\MF-108S.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "MF-109S",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Moog Music\\MF-109S.vst3\\Contents\\x86_64-win\\MF-109S.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "MusePlugin",
+    "path": "C:\\Program Files\\Common Files\\VST3\\MusePlugin.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "MuseRecordingPlugin",
+    "path": "C:\\Program Files\\Common Files\\VST3\\MuseRecordingPlugin.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RealEight",
+    "path": "C:\\Program Files\\Common Files\\VST3\\MusicLab\\RealEight.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RealGuitar",
+    "path": "C:\\Program Files\\Common Files\\VST3\\MusicLab\\RealGuitar.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RealGuitarSteel",
+    "path": "C:\\Program Files\\Common Files\\VST3\\MusicLab\\RealGuitarSteel.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RealStrat",
+    "path": "C:\\Program Files\\Common Files\\VST3\\MusicLab\\RealStrat.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RealStratElite",
+    "path": "C:\\Program Files\\Common Files\\VST3\\MusicLab\\RealStratElite.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Archetype Abasi",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Neural DSP\\Archetype Abasi.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Archetype Cory Wong",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Neural DSP\\Archetype Cory Wong.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Archetype Gojira",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Neural DSP\\Archetype Gojira.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Archetype Nolly",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Neural DSP\\Archetype Nolly.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Archetype Petrucci X",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Neural DSP\\Archetype Petrucci X.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Archetype Plini",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Neural DSP\\Archetype Plini.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Darkglass Ultra",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Neural DSP\\Darkglass Ultra.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Fortin Cali Suite",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Neural DSP\\Fortin Cali Suite.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Fortin Nameless Suite",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Neural DSP\\Fortin Nameless Suite.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Fortin NTS Suite",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Neural DSP\\Fortin NTS Suite.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Mantra",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Neural DSP\\Mantra.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "OMEGA Ampworks Granophyre",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Neural DSP\\OMEGA Ampworks Granophyre.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Parallax",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Neural DSP\\Parallax.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Supernova Delay",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Nuro Audio\\Supernova Delay.vst3\\Contents\\x86_64-win\\Supernova Delay.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Supernova Verb",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Nuro Audio\\Supernova Verb.vst3\\Contents\\x86_64-win\\Supernova Verb.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Supernova",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Nuro Audio\\Supernova.vst3\\Contents\\x86_64-win\\Supernova.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Xpitch",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Nuro Audio\\Xpitch.vst3\\Contents\\x86_64-win\\Xpitch.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Xrack Comp",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Nuro Audio\\Xrack Comp.vst3\\Contents\\x86_64-win\\Xrack Comp.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Xrack Max",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Nuro Audio\\Xrack Max.vst3\\Contents\\x86_64-win\\Xrack Max.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Xrack Mod",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Nuro Audio\\Xrack Mod.vst3\\Contents\\x86_64-win\\Xrack Mod.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Xrack Pro",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Nuro Audio\\Xrack Pro.vst3\\Contents\\x86_64-win\\Xrack Pro.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Xrack Sat",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Nuro Audio\\Xrack Sat.vst3\\Contents\\x86_64-win\\Xrack Sat.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Xrack Tone",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Nuro Audio\\Xrack Tone.vst3\\Contents\\x86_64-win\\Xrack Tone.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Xrack Transient",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Nuro Audio\\Xrack Transient.vst3\\Contents\\x86_64-win\\Xrack Transient.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Xrider",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Nuro Audio\\Xrider.vst3\\Contents\\x86_64-win\\Xrider.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Xvox Comp",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Nuro Audio\\Xvox Comp.vst3\\Contents\\x86_64-win\\Xvox Comp.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Xvox DS",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Nuro Audio\\Xvox DS.vst3\\Contents\\x86_64-win\\Xvox DS.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Xvox Pro",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Nuro Audio\\Xvox Pro.vst3\\Contents\\x86_64-win\\Xvox Pro.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Xvox SFX",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Nuro Audio\\Xvox SFX.vst3\\Contents\\x86_64-win\\Xvox SFX.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Xvox Space",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Nuro Audio\\Xvox Space.vst3\\Contents\\x86_64-win\\Xvox Space.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Xvox Tone",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Nuro Audio\\Xvox Tone.vst3\\Contents\\x86_64-win\\Xvox Tone.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Xvox",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Nuro Audio\\Xvox.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "OP-X PRO-II",
+    "path": "C:\\Program Files\\Common Files\\VST3\\OP-X PRO-II.vst3\\Contents\\x86_64-win\\OP-X PRO-II.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "OTT",
+    "path": "C:\\Program Files\\Common Files\\VST3\\OTT.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Pianoteq 8",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Pianoteq 8.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Maag EQ2",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Plugin Alliance\\Maag EQ2.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Maag EQ4",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Plugin Alliance\\Maag EQ4.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Maag MAGNUM-K",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Plugin Alliance\\Maag MAGNUM-K.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "VirtualCZ",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Plugin Boutique\\VirtualCZ.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Comet",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Polyverse\\Comet.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Filterverse",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Polyverse\\Filterverse.vst3\\Contents\\x86_64-win\\Filterverse.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Filtron",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Polyverse\\Filtron.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Gatekeeper",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Polyverse\\Gatekeeper.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "IWish64",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Polyverse\\IWish64.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Manipulator",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Polyverse\\Manipulator.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Supermodal",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Polyverse\\Supermodal.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Wider",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Polyverse\\Wider.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Pulsar Vocal Studio",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Pulsar Audio\\Pulsar Vocal Studio.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RePitch",
+    "path": "C:\\Program Files\\Common Files\\VST3\\RePitch.vst3\\Contents\\x86_64-win\\RePitch.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Rhodes V8 Pro",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Rhodes\\Rhodes V8 Pro.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "JD-800",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Roland Cloud\\JD-800.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "JUNO-106",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Roland Cloud\\JUNO-106.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "JUNO-60",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Roland Cloud\\JUNO-60.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "JUPITER-8",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Roland Cloud\\JUPITER-8.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "JV-1080",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Roland Cloud\\JV-1080.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "JX-3P",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Roland Cloud\\JX-3P.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SH-2",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Roland Cloud\\SH-2.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "XV-5080",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Roland Cloud\\XV-5080.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Serum",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Serum.vst3\\Contents\\x86_64-win\\Serum.vst3",
+    "format": "vst3",
+    "manufacturer": "Xfer Records",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": true,
+    "is_effect": false
+  },
+  {
+    "name": "Fresh Air",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Slate Digital\\Fresh Air.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Virtual Mix Rack",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Slate Digital\\Virtual Mix Rack.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Marshall JMP 2203",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Softube\\Marshall JMP 2203.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Model 72 FX Synthesizer System",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Softube\\Model 72 FX Synthesizer System.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Model 72 Synthesizer System",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Softube\\Model 72 Synthesizer System.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Model 80 Five Voice Synthesizer",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Softube\\Model 80 Five Voice Synthesizer.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Model 82 Sequencing Mono Synth",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Softube\\Model 82 Sequencing Mono Synth.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Model 84 Polyphonic Synthesizer",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Softube\\Model 84 Polyphonic Synthesizer.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SSL Fusion Stereo Image",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Solid State Logic\\SSL Fusion Stereo Image.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "OP-X PRO-II",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Sonic Projects\\OP-X PRO-II.vst3\\Contents\\x86_64-win\\OP-X PRO-II.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Astra",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Splice\\Astra.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Beatmaker",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Splice\\Beatmaker.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Splice INSTRUMENT",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Splice\\Splice INSTRUMENT.vst3\\Contents\\x86_64-win\\Splice INSTRUMENT.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SpliceBridge",
+    "path": "C:\\Program Files\\Common Files\\VST3\\SpliceBridge.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "STL Tonality - Wes Borland",
+    "path": "C:\\Program Files\\Common Files\\VST3\\STL Tones\\STL Tonality - Wes Borland.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "BigSky",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Strymon\\BigSky.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "LegendHZ",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Synapse Audio\\LegendHZ.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "LegendHZ_FX",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Synapse Audio\\LegendHZ_FX.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "EZbass",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Toontrack\\EZbass.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Toontrack Audio Sender",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Toontrack\\Toontrack Audio Sender.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "BEATMAKER",
+    "path": "C:\\Program Files\\Common Files\\VST3\\uJAM\\BEATMAKER.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SE-PERRCS",
+    "path": "C:\\Program Files\\Common Files\\VST3\\uJAM\\SE-PERRCS.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SE-STRIIIINGS",
+    "path": "C:\\Program Files\\Common Files\\VST3\\uJAM\\SE-STRIIIINGS.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "ValhallaFutureVerb",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Valhalla DSP\\ValhallaFutureVerb.vst3",
+    "format": "vst3",
+    "manufacturer": "Valhalla DSP",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "ValhallaDelay",
+    "path": "C:\\Program Files\\Common Files\\VST3\\ValhallaDSP\\ValhallaDelay.vst3",
+    "format": "vst3",
+    "manufacturer": "Valhalla DSP",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "ValhallaFreqEcho",
+    "path": "C:\\Program Files\\Common Files\\VST3\\ValhallaDSP\\ValhallaFreqEcho.vst3",
+    "format": "vst3",
+    "manufacturer": "Valhalla DSP",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "ValhallaPlate",
+    "path": "C:\\Program Files\\Common Files\\VST3\\ValhallaDSP\\ValhallaPlate.vst3",
+    "format": "vst3",
+    "manufacturer": "Valhalla DSP",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "ValhallaRoom",
+    "path": "C:\\Program Files\\Common Files\\VST3\\ValhallaDSP\\ValhallaRoom.vst3",
+    "format": "vst3",
+    "manufacturer": "Valhalla DSP",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "ValhallaShimmer",
+    "path": "C:\\Program Files\\Common Files\\VST3\\ValhallaDSP\\ValhallaShimmer.vst3",
+    "format": "vst3",
+    "manufacturer": "Valhalla DSP",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "ValhallaSpaceModulator",
+    "path": "C:\\Program Files\\Common Files\\VST3\\ValhallaDSP\\ValhallaSpaceModulator.vst3",
+    "format": "vst3",
+    "manufacturer": "Valhalla DSP",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "ValhallaSupermassive",
+    "path": "C:\\Program Files\\Common Files\\VST3\\ValhallaDSP\\ValhallaSupermassive.vst3",
+    "format": "vst3",
+    "manufacturer": "Native Instruments",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": true,
+    "is_effect": false
+  },
+  {
+    "name": "ValhallaUberMod",
+    "path": "C:\\Program Files\\Common Files\\VST3\\ValhallaDSP\\ValhallaUberMod.vst3",
+    "format": "vst3",
+    "manufacturer": "Valhalla DSP",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "ValhallaVintageVerb",
+    "path": "C:\\Program Files\\Common Files\\VST3\\ValhallaDSP\\ValhallaVintageVerb.vst3",
+    "format": "vst3",
+    "manufacturer": "Valhalla DSP",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Vovious",
+    "path": "C:\\Program Files\\Common Files\\VST3\\Vovious.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RC-20 Retro Color",
+    "path": "C:\\Program Files\\Common Files\\VST3\\XLN Audio\\RC-20 Retro Color.vst3",
+    "format": "vst3",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RaveGenerator3",
+    "path": "C:\\Program Files\\VSTPlugins\\Audioblast\\RaveGenerator3.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Big Goat",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Big Goat.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Blue Face",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Blue Face.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Chief Chorus",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Chief Chorus.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Chorus Ensembler",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Chorus Ensembler.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Dark Memory",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Dark Memory.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Deleight",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Deleight.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Distortion 1 mkII",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Distortion 1 mkII.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Dr Drive",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Dr Drive.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Dr Phase",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Dr Phase.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Echoes T7E mkII",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Echoes T7E mkII.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Electric Matter",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Electric Matter.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "GrainSpace",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\GrainSpace.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Green Reaper",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Green Reaper.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Harmonic Maximizer",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Harmonic Maximizer.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Heavy Pedal mkII",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Heavy Pedal mkII.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Klirrton Grindstein",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Klirrton Grindstein.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "L12X Solid State Amplifier",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\L12X Solid State Amplifier.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "LDC2-Compander",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\LDC2-Compander.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Low Filter",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Low Filter.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Octaver 82",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Octaver 82.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "PlexiTape",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\PlexiTape.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Polaris",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Polaris.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "PolyComp",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\PolyComp.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Pre-X7",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Pre-X7.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Pyros",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Pyros.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Side Filter",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Side Filter.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Solidus Randy 250",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Solidus Randy 250.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Solidus VS8100",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Solidus VS8100.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Space Station UM282",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Space Station UM282.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "The Bluesman",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\The Bluesman.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "The Driver",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\The Driver.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "The Overseer",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\The Overseer.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "The Shredder",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\The Shredder.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "The Sword",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\The Sword.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "TS1-TransientShaper",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\TS1-TransientShaper.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Tube Modulator",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\Tube Modulator.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "VertiVerb VRS23",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\VertiVerb VRS23.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "XenoVerb",
+    "path": "C:\\Program Files\\VSTPlugins\\Audiority\\XenoVerb.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Minimonsta2",
+    "path": "C:\\Program Files\\VSTPlugins\\GForce\\Minimonsta2.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "OB-X",
+    "path": "C:\\Program Files\\VSTPlugins\\GForce\\OB-X.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SEM",
+    "path": "C:\\Program Files\\VSTPlugins\\GForce\\SEM.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Keyscape",
+    "path": "C:\\Program Files\\VSTPlugins\\Keyscape.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "EfektorMoonMuffin",
+    "path": "C:\\Program Files\\VSTPlugins\\Kuassa\\EfektorMoonMuffin.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Rift",
+    "path": "C:\\Program Files\\VSTPlugins\\Minimal Audio\\Rift.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RealEight (4 mono)",
+    "path": "C:\\Program Files\\VSTPlugins\\MusicLab\\RealEight (4 mono).dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RealEight (4 stereo)",
+    "path": "C:\\Program Files\\VSTPlugins\\MusicLab\\RealEight (4 stereo).dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "RealEight",
+    "path": "C:\\Program Files\\VSTPlugins\\MusicLab\\RealEight.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Archetype Abasi",
+    "path": "C:\\Program Files\\VSTPlugins\\Neural DSP\\Archetype Abasi.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Archetype Cory Wong",
+    "path": "C:\\Program Files\\VSTPlugins\\Neural DSP\\Archetype Cory Wong.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Archetype Gojira",
+    "path": "C:\\Program Files\\VSTPlugins\\Neural DSP\\Archetype Gojira.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Archetype Nolly",
+    "path": "C:\\Program Files\\VSTPlugins\\Neural DSP\\Archetype Nolly.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Archetype Plini",
+    "path": "C:\\Program Files\\VSTPlugins\\Neural DSP\\Archetype Plini.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Darkglass Ultra",
+    "path": "C:\\Program Files\\VSTPlugins\\Neural DSP\\Darkglass Ultra.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Fortin Cali Suite",
+    "path": "C:\\Program Files\\VSTPlugins\\Neural DSP\\Fortin Cali Suite.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Fortin Nameless Suite",
+    "path": "C:\\Program Files\\VSTPlugins\\Neural DSP\\Fortin Nameless Suite.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Fortin NTS Suite",
+    "path": "C:\\Program Files\\VSTPlugins\\Neural DSP\\Fortin NTS Suite.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "OMEGA Ampworks Granophyre",
+    "path": "C:\\Program Files\\VSTPlugins\\Neural DSP\\OMEGA Ampworks Granophyre.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Parallax",
+    "path": "C:\\Program Files\\VSTPlugins\\Neural DSP\\Parallax.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Omnisphere",
+    "path": "C:\\Program Files\\VSTPlugins\\Omnisphere.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": true,
+    "is_effect": false
+  },
+  {
+    "name": "Pianoteq 8",
+    "path": "C:\\Program Files\\VSTPlugins\\Pianoteq 8.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Maag EQ2",
+    "path": "C:\\Program Files\\VSTPlugins\\Plugin Alliance\\Maag EQ2.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Maag EQ4",
+    "path": "C:\\Program Files\\VSTPlugins\\Plugin Alliance\\Maag EQ4.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Maag MAGNUM-K",
+    "path": "C:\\Program Files\\VSTPlugins\\Plugin Alliance\\Maag MAGNUM-K.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Trilian",
+    "path": "C:\\Program Files\\VSTPlugins\\Trilian.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "BEATMAKER",
+    "path": "C:\\Program Files\\VSTPlugins\\UJAM\\BEATMAKER.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SE-PERRCS",
+    "path": "C:\\Program Files\\VSTPlugins\\UJAM\\SE-PERRCS.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "SE-STRIIIINGS",
+    "path": "C:\\Program Files\\VSTPlugins\\UJAM\\SE-STRIIIINGS.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "FL Studio VSTi (Multi)",
+    "path": "C:\\Program Files\\Common Files\\VST2\\FL Studio VSTi (Multi).dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "FL Studio VSTi",
+    "path": "C:\\Program Files\\Common Files\\VST2\\FL Studio VSTi.dll",
+    "format": "vst2",
+    "manufacturer": "Unknown",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": false,
+    "is_effect": true
+  },
+  {
+    "name": "Serum",
+    "path": "C:\\Program Files\\Common Files\\VST2\\Serum.dll",
+    "format": "vst2",
+    "manufacturer": "Xfer Records",
+    "version": "Unknown",
+    "category": "Unknown",
+    "is_instrument": true,
+    "is_effect": false
+  }
+]

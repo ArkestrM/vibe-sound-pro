@@ -4,7 +4,7 @@ Vibe Sound Production - GUI Application
 """
 
 import tkinter as tk
-from tkinter import ttk, messagebox, scrolledtext, filedialog
+from tkinter import ttk, messagebox, scrolledtext, filedialog, simpledialog
 import threading
 import json
 import os
@@ -1175,13 +1175,43 @@ class VibeSoundGUI:
         self.status_bar.config(text=f"❌ Ошибка: {error}")
     
     def save_current_preset(self):
-        """Сохраняет текущий пресет"""
+        """Сохраняет пресет: спрашивает имя, сохраняет в проект + в FL Studio"""
         if not self.current_preset:
             messagebox.showwarning("Внимание", "Сначала создайте пресет")
             return
         
-        self.preset_builder.save_preset(self.current_preset.name)
-        messagebox.showinfo("Успех", f"Пресет сохранен:\n{self.current_preset.name}")
+        # 1. Спрашиваем имя
+        name = simpledialog.askstring(
+            "Сохранение пресета",
+            "Введите имя пресета:",
+            initialvalue=self.current_preset.name
+        )
+        if not name or not name.strip():
+            return  # Пользователь нажал Cancel или оставил пустым
+        
+        name = name.strip()
+        
+        # 2. Сохраняем локально в проекте
+        self.preset_builder.save_preset(name)
+        
+        # 3. Сохраняем в папку FL Studio
+        fl_presets_dir = r"C:\Users\ARKESTR\Documents\Image-Line\FL Studio\Presets\Mixer presets\VibeSound"
+        try:
+            os.makedirs(fl_presets_dir, exist_ok=True)
+            fl_filepath = os.path.join(fl_presets_dir, f"{name}.json")
+            import json
+            with open(fl_filepath, 'w', encoding='utf-8') as f:
+                json.dump(self.current_preset.to_dict(), f, indent=2, ensure_ascii=False)
+            
+            messagebox.showinfo("Успех", 
+                f"Пресет сохранен!\n\n"
+                f"Имя: {name}\n"
+                f"Проект: presets/{name}.json\n"
+                f"FL Studio: {fl_filepath}")
+        except Exception as e:
+            messagebox.showwarning("Частично", 
+                f"Сохранено в проекте, но не в FL Studio:\n{str(e)}")
+        
         self.update_recent_presets()
     
     def load_preset(self):

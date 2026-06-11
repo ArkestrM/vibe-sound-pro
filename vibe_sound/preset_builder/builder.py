@@ -217,66 +217,6 @@ class PresetBuilder:
         
         print(f"✅ Пресет сохранен: {filepath}")
     
-    def save_as_fst(self, name: str, filepath: str) -> bool:
-        """
-        Сохраняет пресет в формате .fst (FL Studio Preset) — экспериментально.
-        Формат основан на реверс-инжиниринге ILST.
-        """
-        import struct
-        preset = self.presets.get(name)
-        if not preset:
-            return False
-        
-        try:
-            data = bytearray()
-            
-            # Magic header "ILST" (Image-Line STate)
-            data.extend(b'ILST')
-            
-            # Version
-            data.extend(struct.pack('<I', 1))
-            
-            # Plugin chain name (64 bytes, null-padded)
-            chain_name = preset.name.encode('utf-8')[:63]
-            data.extend(chain_name)
-            data.extend(b'\x00' * (64 - len(chain_name)))
-            
-            # Number of plugins
-            data.extend(struct.pack('<I', len(preset.plugins)))
-            
-            # Each plugin
-            for plugin in preset.plugins:
-                # Plugin name (64 bytes)
-                pname = plugin.plugin_name.encode('utf-8')[:63]
-                data.extend(pname)
-                data.extend(b'\x00' * (64 - len(pname)))
-                
-                # Number of parameters
-                params = plugin.parameters or {}
-                data.extend(struct.pack('<I', len(params)))
-                
-                # Parameters (name + value)
-                for param_name, value in params.items():
-                    # Param name (32 bytes)
-                    pkey = str(param_name).encode('utf-8')[:31]
-                    data.extend(pkey)
-                    data.extend(b'\x00' * (32 - len(pkey)))
-                    
-                    # Param value (float)
-                    try:
-                        fval = float(value)
-                    except (ValueError, TypeError):
-                        fval = 0.0
-                    data.extend(struct.pack('<f', fval))
-            
-            with open(filepath, 'wb') as f:
-                f.write(bytes(data))
-            
-            return True
-        except Exception as e:
-            print(f"Ошибка создания .fst: {e}")
-            return False
-    
     def load_preset(self, filepath: str) -> Optional[ProcessingChain]:
         """Загружает пресет из файла"""
         try:

@@ -377,11 +377,18 @@ class VibeSoundGUI:
                  width=18, height=2,
                  relief='flat', cursor='hand2').pack(side=tk.LEFT, padx=5)
         
+        tk.Button(action_frame, text="📝 Экспорт для FL", 
+                 command=self.export_preset_for_fl,
+                 bg=self.secondary_bg, fg=self.fg_color,
+                 font=('Segoe UI', 11, 'bold'),
+                 width=18, height=2,
+                 relief='flat', cursor='hand2').pack(side=tk.LEFT, padx=5)
+        
         tk.Button(action_frame, text="🎹 Применить в FL Studio", 
                  command=self.apply_preset_to_fl,
                  bg='#4a90e2', fg='white',
                  font=('Segoe UI', 11, 'bold'),
-                 width=25, height=2,
+                 width=22, height=2,
                  relief='flat', cursor='hand2').pack(side=tk.LEFT, padx=5)
         
         return frame
@@ -1175,64 +1182,89 @@ class VibeSoundGUI:
         self.status_bar.config(text=f"❌ Ошибка: {error}")
     
     def save_current_preset(self):
-        """Сохраняет пресет: спрашивает имя, сохраняет в проект + в FL Studio как .fst"""
+        """Сохраняет пресет: спрашивает имя, сохраняет в проект"""
         if not self.current_preset:
             messagebox.showwarning("Внимание", "Сначала создайте пресет")
             return
         
-        # 1. Спрашиваем имя
         name = simpledialog.askstring(
             "Сохранение пресета",
-            "Введите имя пресета:\n(будет сохранено в формате .fst)",
+            "Введите имя пресета:",
             initialvalue=self.current_preset.name
         )
         if not name or not name.strip():
             return
         
         name = name.strip()
-        
-        # 2. Сохраняем локально в проекте (JSON)
         self.preset_builder.save_preset(name)
+        messagebox.showinfo("Успех", f"Пресет сохранен:\n{name}")
+        self.update_recent_presets()
+    
+    def export_preset_for_fl(self):
+        """Экспортирует пресет для FL Studio: JSON + TXT инструкция"""
+        if not self.current_preset:
+            messagebox.showwarning("Внимание", "Сначала создайте пресет")
+            return
         
-        # 3. Сохраняем в папку FL Studio как .fst
-        fl_presets_dir = r"C:\Users\ARKESTR\Documents\Image-Line\FL Studio\Presets\Mixer presets\VibeSound"
-        fst_ok = False
-        json_ok = False
+        name = simpledialog.askstring(
+            "Экспорт для FL Studio",
+            "Введите имя:",
+            initialvalue=self.current_preset.name
+        )
+        if not name or not name.strip():
+            return
+        name = name.strip()
         
+        # Папка FL Studio
+        fl_dir = r"C:\Users\ARKESTR\Documents\Image-Line\FL Studio\Presets\Mixer presets\VibeSound"
         try:
-            os.makedirs(fl_presets_dir, exist_ok=True)
+            os.makedirs(fl_dir, exist_ok=True)
             
-            # Сохраняем .fst (экспериментально)
-            fst_path = os.path.join(fl_presets_dir, f"{name}.fst")
-            fst_ok = self.preset_builder.save_as_fst(name, fst_path)
-            
-            # Также сохраняем JSON для надежности
-            json_path = os.path.join(fl_presets_dir, f"{name}.json")
+            # 1. JSON с данными
+            json_path = os.path.join(fl_dir, f"{name}.json")
             with open(json_path, 'w', encoding='utf-8') as f:
                 json.dump(self.current_preset.to_dict(), f, indent=2, ensure_ascii=False)
-            json_ok = True
             
-            # Формируем сообщение
-            msg = f"Пресет сохранен!\n\nИмя: {name}\n\n"
-            msg += f"Проект: presets/{name}.json\n"
-            if fst_ok:
-                msg += f"FL Studio (.fst): {fst_path}\n"
-            if json_ok:
-                msg += f"FL Studio (.json backup): {json_path}\n"
+            # 2. TXT с пошаговой инструкцией
+            txt_path = os.path.join(fl_dir, f"{name} (инструкция).txt")
+            plugins_lines = "\n".join([
+                f"  {i}. {p.plugin_name}" + 
+                (f"  ({', '.join(f'{k}={v}' for k,v in p.parameters.items())})" if p.parameters else "")
+                for i, p in enumerate(self.current_preset.plugins, 1)
+            ])
             
-            if fst_ok:
-                msg += "\n✅ .fst создан. Открой его в FL Studio через Browser → Presets."
-            else:
-                msg += "\n⚠️ .fst не создан (экспериментальный формат).\n"
-                msg += "Используй .json или сохраните вручную через меню плагина."
+            txt = f"""=== Vibe Sound — Пресет: {name} ===
+Инструмент: {self.current_preset.instrument}
+Стиль: {self.current_preset.style}
+
+=== Цепочка обработки (добавьте вручную в микшере) ===
+{plugins_lines}
+
+=== Как применить в FL Studio ===
+1. Откройте микшер (клавиша F9)
+2. Выберите трек
+3. Кликните пустой слот эффекта
+4. Выберите плагин из списка выше
+5. Настройте параметры согласно значениям
+6. Повторите для каждого плагина в цепочке
+
+=== Примечание ===
+.fst — это бинарный формат ОДНОГО плагина.
+Цепочку из нескольких плагинов нельзя сохранить как один .fst.
+Используйте эту инструкцию для ручного применения.
+"""
+            with open(txt_path, 'w', encoding='utf-8') as f:
+                f.write(txt)
             
-            messagebox.showinfo("Успех", msg)
+            messagebox.showinfo("Экспорт готов", 
+                f"Файлы созданы:\n\n"
+                f"📄 {json_path}\n"
+                f"📝 {txt_path}\n\n"
+                f"Откройте .txt для пошаговой инструкции.")
+            self.status_bar.config(text="✅ Экспортировано для FL Studio")
             
         except Exception as e:
-            messagebox.showwarning("Частично", 
-                f"Сохранено в проекте, но ошибка в FL Studio:\n{str(e)}")
-        
-        self.update_recent_presets()
+            messagebox.showerror("Ошибка", str(e))
     
     def load_preset(self):
         """Загружает пресет из файла"""
